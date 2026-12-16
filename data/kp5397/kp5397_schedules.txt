@@ -1,0 +1,37 @@
+NGC2090        season1 start 1995-02-15 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=4
+NGC224-FIELD   season1 start 1994-02-16 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=2
+NGC247-FIELD   season1 start 1994-05-23 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=2
+NGC2541        season1 start 1994-12-28 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=4
+NGC3031-MAJOR  season1 start 1995-01-20 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=['F336W', 'F439W'] frames=8
+NGC3031-V30    season1 start 1995-01-20 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=['F336W', 'F439W'] frames=8
+NGC3198        season1 start 1994-11-16 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=4
+NGC3351        season1 start 1994-11-29 NV=12 T= 55.0  t-t0: 0.0 8.1 17.1 19.4 22.2 24.9 28.6 32.2 36.7 41.8 47.7 55.0
+               NI=4 other filters=['F439W'] frames=38
+NGC3621        season1 start 1994-12-27 NV=12 T= 59.3  t-t0: 0.0 7.9 19.0 21.1 24.1 27.8 31.6 35.7 40.9 46.8 53.0 59.3
+               NI=5 other filters=['F336W', 'F439W'] frames=42
+NGC4321        season1 start 1994-04-23 NV=12 T= 57.2  t-t0: 0.0 10.9 13.2 16.6 19.4 23.3 27.7 33.0 38.1 45.0 55.2 57.2
+               NI=4 other filters=[] frames=34
+NGC4414        season1 start 1995-04-06 NV=12 T= 64.3  t-t0: 0.0 1.9 3.6 6.0 9.0 13.1 17.5 23.0 29.5 38.6 50.0 64.3
+               NI=4 other filters=['F439W'] frames=38
+NGC4535        season1 start 1994-06-09 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=4
+NGC4725        season1 start 1995-04-12 NV=12 T= 63.6  t-t0: 0.0 8.7 20.0 22.9 25.5 28.9 33.2 37.1 42.4 48.4 55.2 63.6
+               NI=4 other filters=['F439W'] frames=39
+NGC5457-FLD1   season1 start 1994-03-22 NV=11 T= 48.2  t-t0: 0.0 7.6 16.8 19.3 24.9 28.6 32.8 36.7 41.8 43.8 48.2
+NGC5457-FLD1   season2 start 1995-03-22 NV= 1 T=  0.0  t-t0: 0.0
+               NI=4 other filters=['F336W', 'F439W'] frames=23
+NGC5457-FLD2   season1 start 1994-03-18 NV= 1 T=  0.0  t-t0: 0.0
+               NI=4 other filters=['F439W'] frames=8
+NGC598-FIELD   season1 start 1994-02-17 NV= 1 T=  0.0  t-t0: 0.0
+               NI=1 other filters=[] frames=2
+NGC7331        season1 start 1994-06-18 NV=10 T= 59.4  t-t0: 0.0 8.8 22.1 23.9 27.8 31.0 35.2 40.1 51.8 59.4
+               NI=3 other filters=[] frames=27
+NGC925         season1 start 1994-08-08 NV=13 T= 69.8  t-t0: 0.0 8.6 18.1 21.1 23.9 27.6 31.0 35.2 40.0 45.5 52.0 59.9 69.8
+               NI=5 other filters=['F439W'] frames=48
