@@ -1,0 +1,145 @@
+
+======== M81 / GO 2227 validation
+frames 56 unique MAST ids 56 filter mismatches 0
+|dt| <= 0.72 min (rounding of 0.001 d): 50  outside: [('w0tp0302t', 'major', 'F785LP', '3.27'), ('w0tp0602t', 'major', 'F785LP', '-3.09'), ('w0tp0902t', 'major', 'F785LP', '-4.93'), ('w0tp0c03t', 'major', 'F785LP', '1.51'), ('w0tp0e02t', 'major', 'F785LP', '-7.42'), ('w0tp0g02t', 'major', 'F785LP', '-7.9')]
+heliocentric correction HJD - JD, all 56 frames (min): 4.69 to 5.09
+frames consistent with heliocentric times (|dt - ltt| <= 0.72 min): 0 of 56
+  w0tp0302t F785LP dt  +3.27  ltt +4.99  dt-ltt  -1.72  sign matches ltt: True
+  w0tp0602t F785LP dt  -3.09  ltt +5.08  dt-ltt  -8.17  sign matches ltt: False
+  w0tp0902t F785LP dt  -4.93  ltt +5.04  dt-ltt  -9.97  sign matches ltt: False
+  w0tp0c03t F785LP dt  +1.51  ltt +4.73  dt-ltt  -3.22  sign matches ltt: True
+  w0tp0e02t F785LP dt  -7.42  ltt +4.79  dt-ltt -12.21  sign matches ltt: False
+  w0tp0g02t F785LP dt  -7.90  ltt +5.05  dt-ltt -12.95  sign matches ltt: False
+Cycle 1 (all frames, both fields): 1991-12-30 14:23 to 1992-02-11 02:52
+Cycle 2 (all frames, both fields): 1992-12-28 02:25 to 1993-02-11 05:47
+
+======== GO 5397 target coverage
+  NGC2090        nV= 1 seasons=1
+  NGC224-FIELD   nV= 1 seasons=1
+  NGC247-FIELD   nV= 1 seasons=1
+  NGC2541        nV= 1 seasons=1
+  NGC3031-MAJOR  nV= 1 seasons=1
+  NGC3031-V30    nV= 1 seasons=1
+  NGC3198        nV= 1 seasons=1
+  NGC3351        nV=12 seasons=1
+  NGC3621        nV=12 seasons=1
+  NGC4321        nV=12 seasons=1
+  NGC4414        nV=12 seasons=1
+  NGC4535        nV= 1 seasons=1
+  NGC4725        nV=12 seasons=1
+  NGC5457-FLD1   nV=12 seasons=2
+  NGC5457-FLD2   nV= 1 seasons=1
+  NGC598-FIELD   nV= 1 seasons=1
+  NGC7331        nV=10 seasons=1
+  NGC925         nV=13 seasons=1
+  NGC 5457 (f1): visits after the first season (not in the monitoring block): [('u2780d', 365.0, ['F555W'])]  (d after first visit, filters)
+
+======== Epoch merging
+dropped exposures (< 10 s): [('NGC7331', 'u2781x01t', 0.5), ('NGC925', 'u2780j01t', 0.5), ('NGC925', 'u2780j02t', 0.5), ('NGC925', 'u2780j03t', 0.5)]
+within-epoch frame separations (d): min 0.011  max 0.211  n=91
+consecutive F555W exposures within one visit (d): 0.011-0.088, median 0.056, n=89
+epoch merging two visits: NGC 5457 (f1) epoch 11, visits ['u2780b', 'u2780c'], span 0.191 d
+epoch merging two visits: NGC 7331 epoch 9, visits ['u2781s', 'u27820'], span 0.333 d
+smallest between-epoch gap (d): 0.742
+
+======== Known-answer test vs MF05 Tables 1-2
+rows 18 reproduced 17 max residual among them 0.009
+N=12 at printed 0.960: 5.024; at 0.950: 0.005
+
+======== Table 1 and gap-set fits
+block          instr    N   span xx_sort rms_sort rms_geom xx_exec rms_exec sd_gaps  p_rand
+M81 Cyc. 1     WF/PC-1 12   42.3  0.9315     0.44     0.43  0.9995     3.19    3.19  0.0815
+M81 Cyc. 2     WF/PC-1  6   45.0  0.9085     0.53     0.36  0.9085     0.53    5.02  0.0385
+NGC 3351       WFPC2   12   55.0  0.9690     0.20     0.19  0.9995     2.19    2.19  0.0005
+NGC 3621       WFPC2   12   59.3  0.9690     0.58     0.60  0.9995     2.43    2.43  0.0545
+NGC 4321       WFPC2   12   57.2  0.9600     0.47     0.51  0.9985     2.86    2.86  0.0335
+NGC 4414       WFPC2   12   64.3  0.9500     0.24     0.29  0.9500     0.25    3.96  0.0005
+NGC 4725       WFPC2   12   63.6  0.9685     0.27     0.28  0.9995     2.64    2.64  0.0015
+NGC 5457 (f1)  WFPC2   11   48.2  0.9655     0.39     0.42  0.9995     2.09    2.07  0.0165
+NGC 7331       WFPC2   10   59.4  0.9510     0.53     0.47  0.9995     3.77    3.77  0.0190
+NGC 925        WFPC2   12   59.9  0.9715     0.23     0.23  0.9995     2.25    2.25  0.0005
+sorted xx range 0.9085-0.9715 (2 dp: 0.91-0.97); rms range 0.20-0.58
+geometric better in 5, worse in 5, max |diff| 0.17 d
+
+======== Execution order
+M81 Cyc. 1     ascending=False first gaps [0.94, 8.96, 10.72] ranks(1=longest) [10, 2, 1] long leading gaps [8.96]  exec-order fit no better than equal spacing=True
+M81 Cyc. 2     ascending=True  first gaps [3.08, 5.03, 7.76] ranks(1=longest) [5, 4, 3] long leading gaps []  exec-order fit no better than equal spacing=False
+NGC 3351       ascending=False first gaps [8.11, 8.98, 2.35] ranks(1=longest) [2, 1, 11] long leading gaps [8.11, 8.98]  exec-order fit no better than equal spacing=True
+NGC 3621       ascending=False first gaps [7.91, 11.12, 2.08] ranks(1=longest) [2, 1, 11] long leading gaps [7.91, 11.12]  exec-order fit no better than equal spacing=True
+NGC 4321       ascending=False first gaps [10.93, 2.28, 3.42] ranks(1=longest) [1, 10, 8] long leading gaps [10.93]  exec-order fit no better than equal spacing=True
+  NOTE NGC 4414: not strictly ascending, but no long gap leads; inversions [(1.88, 1.74)]
+NGC 4414       ascending=False first gaps [1.88, 1.74, 2.41] ranks(1=longest) [10, 11, 9] long leading gaps []  exec-order fit no better than equal spacing=False
+NGC 4725       ascending=False first gaps [8.72, 11.25, 2.95] ranks(1=longest) [2, 1, 10] long leading gaps [8.72, 11.25]  exec-order fit no better than equal spacing=True
+NGC 5457 (f1)  ascending=False first gaps [7.63, 9.13, 2.53] ranks(1=longest) [2, 1, 9] long leading gaps [7.63, 9.13]  exec-order fit no better than equal spacing=True
+NGC 7331       ascending=False first gaps [8.77, 13.35, 1.81] ranks(1=longest) [3, 1, 9] long leading gaps [13.35]  exec-order fit no better than equal spacing=True
+NGC 925        ascending=False first gaps [8.63, 9.45, 3.03] ranks(1=longest) [2, 1, 10] long leading gaps [8.63, 9.45]  exec-order fit no better than equal spacing=True
+reordered blocks: 8 ['M81 Cyc. 1', 'NGC 3351', 'NGC 3621', 'NGC 4321', 'NGC 4725', 'NGC 5457 (f1)', 'NGC 7331', 'NGC 925']
+long leading gaps in reordered blocks: 7.63-13.35 d
+executed sd / sorted rms (reordered): 4.2-11.0, median 7.2
+executed-order best fit vs equal spacing: min over blocks of (rms_exec - sd_gaps) = -0.002 d
+
+======== Phase uniformity, U^2 (all differences below are in U^2, not U)
+  M81 Cyc. 1     mean exec 0.913 asc 0.917 | sd exec 0.041 asc 0.043
+  NGC 3351       mean exec 0.968 asc 0.966 | sd exec 0.016 asc 0.014
+  NGC 3621       mean exec 0.968 asc 0.968 | sd exec 0.015 asc 0.014
+  NGC 4321       mean exec 0.964 asc 0.964 | sd exec 0.016 asc 0.012
+  NGC 4725       mean exec 0.969 asc 0.968 | sd exec 0.016 asc 0.014
+  NGC 5457 (f1)  mean exec 0.956 asc 0.957 | sd exec 0.027 asc 0.026
+  NGC 7331       mean exec 0.949 asc 0.953 | sd exec 0.023 asc 0.013
+  NGC 925        mean exec 0.971 asc 0.969 | sd exec 0.015 asc 0.014
+P=10-80 d: max|mean diff| 0.005  max|sd diff| 0.010  spread larger for executed in 7/8
+P=10-100 d: max|mean diff| 0.004  max|sd diff| 0.004  spread larger for executed in 6/8
+P=5-150 d: max|mean diff| 0.002  max|sd diff| 0.002  spread larger for executed in 5/8
+
+======== Scheduling latitude: visits flown out of visit-number order (repeat visits excluded)
+  NGC 3351       executed order 1e 1f 1g 1h 1i 1j 1k 1l 1m 1n 1o 1p  moved: []
+  NGC 3621       executed order 0q 0r 0s 0t 0u 0v 0w 0x 0y 0z 10 11  moved: []
+  NGC 4321       executed order 13 14 15 16 17 18 19 1a 1b 1c 1d 12  moved: ['u27812']
+  NGC 4414       executed order 27 28 29 2a 2b 2c 2d 2e 2f 2g 2h 2i  moved: []
+  NGC 4725       executed order 2j 2k 2l 2m 2n 2o 2p 2q 2r 2s 2t 2u  moved: []
+  NGC 5457 (f1)  executed order 01 02 03 04 06 07 08 09 0a 05 0b 0c  moved: ['u27805']
+  NGC 7331       executed order 1q 1r 1t 1u 1v 1w 1x 1y 1z 1s 20 21  moved: ['u2781s']
+  NGC 925        executed order 0e 0f 0g 0h 0i 0j 0k 0l 0m 0n 0o 0p  moved: []
+  M81 Cyc. 1 and 2: visits 01-0c and 0d-0i flown in visit-number order
+
+======== Scheduling latitude: long leading gap with each moved visit put back in its planned slot
+  slot = between the visit-number neighbours that have F555W epochs (30 d before the next one if the
+  moved visit is numbered first); 300 placements across the slot; times rel. to the first epoch
+  NGC 4321       u27812: flown at 57.18 d, slot -30.00 to 0.00 d; long leading gap in 100% of placements; with it dropped: True
+  NGC 5457 (f1)  u27805: flown at 43.78 d, slot 19.29 to 24.95 d; long leading gap in 100% of placements; with it dropped: True
+  NGC 7331       u2781s: flown at 51.75 d, slot 8.77 to 22.12 d; long leading gap in 66% of placements; with it dropped: True
+  moved-visit blocks that keep a long leading gap for every placement and when dropped: 2/3
+
+======== Scheduling latitude: ascending MF05 design + independent jitter U(-tau, tau) d on every epoch
+  P(long leading gap), 20000 draws; design = MF05 rule, ascending, at the block's N, sorted-fit exponent, span
+  block          tau =    0.5      1      2      3      4      5      6      8     10   first tau with P >= 0.05
+  M81 Cyc. 1            0.000  0.000  0.000  0.000  0.002  0.009  0.025  0.081  0.142   8
+  M81 Cyc. 2            0.000  0.000  0.002  0.029  0.073  0.126  0.184  0.276  0.364   4
+  NGC 3351              0.000  0.000  0.000  0.004  0.021  0.038  0.060  0.116  0.175   6
+  NGC 3621              0.000  0.000  0.000  0.002  0.013  0.029  0.049  0.096  0.155   8
+  NGC 4321              0.000  0.000  0.000  0.000  0.004  0.012  0.025  0.065  0.122   8
+  NGC 4414              0.000  0.000  0.000  0.000  0.000  0.002  0.007  0.025  0.061   10
+  NGC 4725              0.000  0.000  0.000  0.001  0.008  0.023  0.037  0.075  0.124   8
+  NGC 5457 (f1)         0.000  0.000  0.000  0.010  0.034  0.057  0.088  0.155  0.224   5
+  NGC 7331              0.000  0.000  0.000  0.000  0.003  0.013  0.027  0.065  0.124   8
+  NGC 925               0.000  0.000  0.000  0.004  0.018  0.036  0.056  0.100  0.162   6
+  P(>= 8 of 10 blocks lead with a long gap) by jitter alone: tau=0.5 d: 0, tau=1 d: 0, tau=2 d: 0, tau=3 d: 1e-21, tau=4 d: 4.1e-15, tau=5 d: 4.9e-12, tau=6 d: 5.7e-10, tau=8 d: 2.1e-07, tau=10 d: 1.1e-05
+
+======== Scheduling latitude: jitter implied by the sorted-gap misfit
+  smallest tau (0.05 d steps) at which MF05 design gaps flown in the executed order and jittered U(-tau, tau)
+  give a median sorted-gap rms >= the observed one; all misfit is put on jitter, so this is an upper bound
+  M81 Cyc. 1     rms_sorted 0.44  tau_hat 0.9
+  M81 Cyc. 2     rms_sorted 0.53  tau_hat 0.8
+  NGC 3351       rms_sorted 0.20  tau_hat 0.3
+  NGC 3621       rms_sorted 0.58  tau_hat 1.45
+  NGC 4321       rms_sorted 0.47  tau_hat 0.95
+  NGC 4414       rms_sorted 0.24  tau_hat 0.35
+  NGC 4725       rms_sorted 0.27  tau_hat 0.4
+  NGC 5457 (f1)  rms_sorted 0.39  tau_hat 0.75
+  NGC 7331       rms_sorted 0.53  tau_hat 0.95
+  NGC 925        rms_sorted 0.23  tau_hat 0.35
+  tau_hat range 0.30-1.45 d, median 0.78 d
+
+======== Realized data (failed exposures dropped) vs scheduled times used above
+NGC 7331: scheduled N=10, realized N=10; realized sorted xx=0.9510 rms=0.54 sd=3.76  t-t0: [0.0, 8.77, 22.12, 23.93, 27.76, 30.98, 35.27, 40.09, 51.75, 59.39]
+NGC 925: scheduled N=12, realized N=12; realized sorted xx=0.9770 rms=0.49 sd=2.36  t-t0: [0.0, 8.63, 18.09, 21.12, 23.94, 30.98, 35.2, 39.96, 45.52, 51.95, 59.93, 69.78]

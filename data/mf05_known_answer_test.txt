@@ -1,0 +1,19 @@
+rows read: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+N= 3 printed xx=0.910  max|code-table| = 0.002
+N= 4 printed xx=0.950  max|code-table| = 0.005
+N= 5 printed xx=0.960  max|code-table| = 0.004
+N= 6 printed xx=0.920  max|code-table| = 0.005
+N= 7 printed xx=0.920  max|code-table| = 0.005
+N= 8 printed xx=0.920  max|code-table| = 0.005
+N= 9 printed xx=0.920  max|code-table| = 0.005
+N=10 printed xx=0.950  max|code-table| = 0.006
+N=11 printed xx=0.955  max|code-table| = 0.004
+N=12 printed xx=0.960  max|code-table| = 5.024   printed xx does not reproduce this row; xx=0.9500 gives 0.005
+N=13 printed xx=0.950  max|code-table| = 0.004
+N=14 printed xx=0.950  max|code-table| = 0.004
+N=15 printed xx=0.965  max|code-table| = 0.005
+N=16 printed xx=0.960  max|code-table| = 0.009
+N=17 printed xx=0.965  max|code-table| = 0.009
+N=18 printed xx=0.965  max|code-table| = 0.005
+N=19 printed xx=0.970  max|code-table| = 0.005
+N=20 printed xx=0.970  max|code-table| = 0.005

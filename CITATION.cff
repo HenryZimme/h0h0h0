@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this code or its data, please cite the paper and this software."
+type: software
+title: "h0h0h0: executed HST Key Project Cepheid cadences vs. the Madore & Freedman (2005) spacing rule"
+version: 1.0.0
+authors:
+  - family-names: Zimmerman
+    given-names: Henry
+    affiliation: "Phillips Academy"
+    orcid: "https://orcid.org/0009-0009-5524-1593"
+repository-code: "https://github.com/HenryZimme/h0h0h0"
+license: MIT
+abstract: >-
+  Recovers the executed F555W visit sequences of ten HST Key Project Cepheid
+  monitoring blocks (programs GO 2227 and GO 5397) from MAST, checks the GO 2227
+  recovery against the epoch tables of Freedman et al. (1994), and compares the
+  schedules with the Madore & Freedman (2005) power-law spacing rule, with an
+  implementation of that rule tested against their Tables 1-2. Includes the MAST
+  extracts and a script that recomputes every number in the paper.
+keywords:
+  - Cepheids
+  - distance scale
+  - Hubble Space Telescope Key Project
+  - cadence design
+  - MAST
+preferred-citation:
+  type: article
+  title: "H0H0H0: How the Hubble Space Telescope Key Project's Cadence Stayed Off Madore & Freedman's Naughty List"
+  authors:
+    - family-names: Zimmerman
+      given-names: Henry
+      orcid: "https://orcid.org/0009-0009-5524-1593"
+  journal: "Research Notes of the AAS"
+  year: 2026
+references:
+  - type: article
+    title: "The Hubble Space Telescope Extragalactic Distance Scale Key Project. I. The Discovery of Cepheids and a New Distance to M81"
+    authors:
+      - family-names: Freedman
+        given-names: Wendy L.
+      - family-names: Hughes
+        given-names: Shaun M.
+      - family-names: Madore
+        given-names: Barry F.
+      - name: "et al."
+    journal: "The Astrophysical Journal"
+    volume: 427
+    start: 628
+    end: 655
+    year: 1994
+  - type: article
+    title: "Nonuniform Sampling and Periodic Signal Detection"
+    authors:
+      - family-names: Madore
+        given-names: Barry F.
+      - family-names: Freedman
+        given-names: Wendy L.
+    journal: "The Astrophysical Journal"
+    volume: 630
+    start: 1054
+    end: 1073
+    year: 2005
